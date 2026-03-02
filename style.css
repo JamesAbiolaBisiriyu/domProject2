@@ -1,0 +1,60 @@
+/* Import Roboto Mono font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+/* Reset default browser spacing and set global font */
+*{
+  margin:0;                 /* Remove default margin */
+  padding:0;                /* Remove default padding */
+  box-sizing:border-box;    /* Include padding & border in element size */
+  font-family: Arial, sans-serif; /* Default font style */
+}
+
+/* Center everything vertically and horizontally on the page */
+body{
+  height:100vh;             /* Full screen height */
+  display:flex;             /* Enable Flexbox */
+  justify-content:center;   /* Center horizontally */
+  align-items:center;       /* Center vertically */
+  background:#f2f2f2;       /* Light grey background */
+}
+
+/* Main container styling */
+.container{
+  text-align:center;        /* Center text content */
+  background:white;         /* White card background */
+  padding:30px;             /* Inner spacing */
+  border-radius:15px;       /* Rounded corners */
+  box-shadow:0 5px 15px rgba(0,0,0,0.2); /* Soft shadow effect */
+}
+
+/* Color box that changes color */
+#color-box{
+  width:220px;              /* Box width */
+  height:220px;             /* Box height */
+  margin:20px auto;         /* Space around + center horizontally */
+  background:steelblue;     /* Default color */
+  border-radius:12px;       /* Rounded edges */
+  transition:background-color 0.4s ease; /* Smooth color change animation */
+}
+
+/* Text displaying the color code */
+#color-code{
+  margin-bottom:15px;       /* Space below text */
+  font-weight:bold;         /* Bold text */
+}
+
+/* Change color button styling */
+#change-color-btn{
+  padding:12px 25px;        /* Button size */
+  border:none;              /* Remove border */
+  background:black;         /* Button color */
+  color:white;              /* Text color */
+  cursor:pointer;           /* Pointer cursor on hover */
+  border-radius:6px;        /* Rounded button */
+  font-size:16px;           /* Text size */
+}
+
+/* Button hover effect */
+#change-color-btn:hover{
+  opacity:0.85;             /* Slight fade effect when hovered */
+}
